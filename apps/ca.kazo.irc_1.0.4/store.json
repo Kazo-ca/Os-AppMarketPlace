@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/Kazo-ca/Os-App-IRC",
+  "project": "src/Kazo.Irc/Kazo.Irc.csproj",
+  "category": "communication",
+  "tags": [
+    "irc",
+    "chat",
+    "ircv3",
+    "websocket",
+    "libera",
+    "messaging"
+  ],
+  "license": "MIT",
+  "commit": "2fc285de2a64dad2c9903b5ec6c29af395fdd594"
+}
