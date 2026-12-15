@@ -33,8 +33,9 @@ packages                          written only by publish.yml, no code history
 The tool `tools/Kazo.Os.MarketPlace.Tool` reads manifests with `AppManifestJsonSerializer` and
 `AppManifestValidator`, and packages with `AppPackage.Read`: the Kazo OS classes themselves, so the
 catalog applies exactly the rules the OS applies at install time. The tool builds the two
-libraries from the `external/KazoOs` submodule (`https://github.com/Kazo-ca/Os`), on the `v3.5.0`
-tag (2026-11-17: Kazo OS 3.5.0 manifests have the `driveProviders` field of
+libraries from the `external/KazoOs` submodule (`https://github.com/Kazo-ca/Os`), on the `v3.8.0`
+tag (2026-12-15: Kazo OS 3.7.0 and later manifests may declare an `icon` per file handler, which
+the strict reading of 3.5.0 refused; since 2026-11-17, Kazo OS 3.5.0 manifests have the `driveProviders` field of
 [ADR 0282](https://github.com/Kazo-ca/Os/blob/main/doc/en/wasm/dev/adr/0282-third-party-drive-providers.md), which the strict reading of older versions refused, and its validator checks
 it; see [Drive providers](#drive-providers-adr-0282)). Each move of the submodule brings the rules
 of that Kazo OS version: the manifest validator, the reserved names, the dangerous capabilities. The `Kazo.Os.*` NuGet packages carry the package reader too: the submodule can be replaced by `PackageReference`
@@ -389,6 +390,11 @@ Actions, errors become annotations on the PR's files. Clone with `--recurse-subm
   its later versions; a submission whose type another app provides is refused (Benoit's decision,
   2026-11-17, option A of three: refuse, warn, nothing). This concerns drive types only: protection
   against an app published under another app's id is a separate study.
+
+- Kazo OS 3.8.0 (2026-12-15): the submodule moves from `v3.5.0` to `v3.8.0`. Apps built on the
+  current SDK declare an `icon` per `fileHandlers` entry (Kazo OS document icons), which the
+  3.5.0 model refused with `Unknown property 'icon' at 'manifest.fileHandlers[n]'`, so their
+  submissions failed "Check folders". No rule is copied into the tool.
 
 - Beta channel (2026-11-14, ADR 0271): 3 betas kept per app on top of the 3 stable versions; a
   beta older than the newest stable version is refused; a "rebuild only" also needs the same
