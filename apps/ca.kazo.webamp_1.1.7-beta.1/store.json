@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/Kazo-ca/Os-App-Webamp",
+  "project": "src/Kazo.Webamp/Kazo.Webamp.csproj",
+  "category": "multimedia",
+  "tags": [
+    "music",
+    "player",
+    "winamp",
+    "playlist",
+    "skins",
+    "visualizer"
+  ],
+  "license": "MIT",
+  "commit": "bc57141a90c3e14a95792de681b2234161f9f3cb"
+}
