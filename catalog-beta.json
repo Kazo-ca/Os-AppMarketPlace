@@ -207,15 +207,15 @@
       },
       "license": "GPL-3.0",
       "repository": "https://github.com/Kazo-ca/Os-App-Chess",
-      "latestVersion": "1.1.2",
+      "latestVersion": "1.1.3",
       "versions": [
         {
-          "version": "1.1.3-beta.1",
-          "commit": "117dfac00bc68eb1e9dcd46b235c8a58afba0fb6",
-          "package": "packages/ca.kazo.chess/1.1.3-beta.1/ca.kazo.chess-1.1.3-beta.1.kazoapp",
-          "sha256": "99a95a2d78f3ef0f8500036aca599f2b5437f12ff45a557f8678ecfb47a925f7",
-          "size": 1348043,
-          "publishedAt": "2026-11-17T19:40:02+00:00",
+          "version": "1.1.3",
+          "commit": "e2761240ebe276718c69764294ce9b52a97a9434",
+          "package": "packages/ca.kazo.chess/1.1.3/ca.kazo.chess-1.1.3.kazoapp",
+          "sha256": "d7ae577fcb51ae0b13dde64eed899f7455c4e7980a6c1fa3c2ae6451d59219f5",
+          "size": 1348005,
+          "publishedAt": "2026-12-15T01:01:59+00:00",
           "capabilities": [
             "dialogs.file-open",
             "dialogs.file-save",
@@ -223,19 +223,19 @@
             "filesystem.user-home.write"
           ],
           "sdkCompatibility": {
-            "minimumVersion": "3.6.0-preview.1"
+            "minimumVersion": "3.6.0"
           },
-          "icon": "assets/ca.kazo.chess/1.1.3-beta.1/icon.png",
+          "icon": "assets/ca.kazo.chess/1.1.3/icon.png",
           "screenshots": [
-            "assets/ca.kazo.chess/1.1.3-beta.1/screenshots/1.png",
-            "assets/ca.kazo.chess/1.1.3-beta.1/screenshots/2.png",
-            "assets/ca.kazo.chess/1.1.3-beta.1/screenshots/3.png"
+            "assets/ca.kazo.chess/1.1.3/screenshots/1.png",
+            "assets/ca.kazo.chess/1.1.3/screenshots/2.png",
+            "assets/ca.kazo.chess/1.1.3/screenshots/3.png"
           ],
           "descriptions": {
-            "en": "assets/ca.kazo.chess/1.1.3-beta.1/description.en.md",
-            "fr": "assets/ca.kazo.chess/1.1.3-beta.1/description.fr.md"
+            "en": "assets/ca.kazo.chess/1.1.3/description.en.md",
+            "fr": "assets/ca.kazo.chess/1.1.3/description.fr.md"
           },
-          "signature": "Z0R3m08Zd0GaWSJvumCx\u002BlzibXiGjUHQ7qLKrj7BTTOw7vOmCLrk8JAqx/DbvWNPvCWrttBtBbUds/YqDsP2\u002Bw==",
+          "signature": "RwdePeY0NRtJsq5FGkyqggQNvRfjCY/9czAvG59gimwOhE4a4wmZAtlrqvi\u002B/MoN9utLAADFF3MlY03rifeoaw==",
           "fileHandlers": [
             {
               "mediaType": "application/x-chess-pgn",
@@ -325,45 +325,6 @@
               ]
             }
           ]
-        },
-        {
-          "version": "1.1.0",
-          "commit": "c64fe542f46f9ed3b85662c1140c6cc13c07dbab",
-          "package": "packages/ca.kazo.chess/1.1.0/ca.kazo.chess-1.1.0.kazoapp",
-          "sha256": "ce8e753a2abe6ac73bd069f00b80a9e42b5a00b0c42b44dde33117c9788e2777",
-          "size": 1348016,
-          "publishedAt": "2026-11-05T20:48:54+00:00",
-          "capabilities": [
-            "dialogs.file-open",
-            "dialogs.file-save",
-            "filesystem.user-home.read",
-            "filesystem.user-home.write"
-          ],
-          "sdkCompatibility": {
-            "minimumVersion": "3.0.0"
-          },
-          "icon": "assets/ca.kazo.chess/1.1.0/icon.png",
-          "screenshots": [
-            "assets/ca.kazo.chess/1.1.0/screenshots/1.png",
-            "assets/ca.kazo.chess/1.1.0/screenshots/2.png",
-            "assets/ca.kazo.chess/1.1.0/screenshots/3.png"
-          ],
-          "descriptions": {
-            "en": "assets/ca.kazo.chess/1.1.0/description.en.md",
-            "fr": "assets/ca.kazo.chess/1.1.0/description.fr.md"
-          },
-          "signature": "25iKg9/mFWiDa2Ad9NJBy2h3dn0GPjquafUl\u002BElKXmvEqKdK3zwOl43ZmTy5jOnOdllaF5tUeb6Z5clLslkFGw==",
-          "fileHandlers": [
-            {
-              "mediaType": "application/x-chess-pgn",
-              "extensions": [
-                ".pgn"
-              ],
-              "actions": [
-                "open"
-              ]
-            }
-          ]
         }
       ]
     },
@@ -385,15 +346,15 @@
       },
       "license": "MIT",
       "repository": "https://github.com/Kazo-ca/Os-App-Deck",
-      "latestVersion": "0.1.2",
+      "latestVersion": "0.2.1",
       "versions": [
         {
-          "version": "0.1.3-beta.1",
-          "commit": "28fde407cf27c85f01630cbf905e30f3c6f0963c",
-          "package": "packages/ca.kazo.deck/0.1.3-beta.1/ca.kazo.deck-0.1.3-beta.1.kazoapp",
-          "sha256": "89a457fd04d8e4bb3368b4bf1131ebd5ef7618ba852aa78f5f18f164bd0ba316",
-          "size": 15657878,
-          "publishedAt": "2026-11-18T04:46:27+00:00",
+          "version": "0.2.1",
+          "commit": "30267eacd63e3d558cbbf36175b2d0f4d0d3b8dd",
+          "package": "packages/ca.kazo.deck/0.2.1/ca.kazo.deck-0.2.1.kazoapp",
+          "sha256": "906692e2ec4e70155d03e6eedd153a44cd98fb730725178a09e97f120f23082d",
+          "size": 15868260,
+          "publishedAt": "2026-12-15T01:01:59+00:00",
           "capabilities": [
             "apps.launch",
             "dialogs.file-open",
@@ -404,19 +365,19 @@
             "filesystem.user-home.write"
           ],
           "sdkCompatibility": {
-            "minimumVersion": "3.6.0-preview.1"
+            "minimumVersion": "3.6.0"
           },
-          "icon": "assets/ca.kazo.deck/0.1.3-beta.1/icon.png",
+          "icon": "assets/ca.kazo.deck/0.2.1/icon.png",
           "screenshots": [
-            "assets/ca.kazo.deck/0.1.3-beta.1/screenshots/1.png",
-            "assets/ca.kazo.deck/0.1.3-beta.1/screenshots/2.png",
-            "assets/ca.kazo.deck/0.1.3-beta.1/screenshots/3.png"
+            "assets/ca.kazo.deck/0.2.1/screenshots/1.png",
+            "assets/ca.kazo.deck/0.2.1/screenshots/2.png",
+            "assets/ca.kazo.deck/0.2.1/screenshots/3.png"
           ],
           "descriptions": {
-            "en": "assets/ca.kazo.deck/0.1.3-beta.1/description.en.md",
-            "fr": "assets/ca.kazo.deck/0.1.3-beta.1/description.fr.md"
+            "en": "assets/ca.kazo.deck/0.2.1/description.en.md",
+            "fr": "assets/ca.kazo.deck/0.2.1/description.fr.md"
           },
-          "signature": "XY711C7GthckS/N7ubwmNSskZFMGl2QZ3Hl4Ae5djRayuSbFpdOu4A33cRk8QscS3NFgse1InvTlcpiVLuYH5A==",
+          "signature": "3ihMJtdlqTPljD4gatLit\u002Bnwka0Uk2vMvNbldOo5AAezsD6Z86PFMKeWZCdx/vg79ARH7Q28Y0JRQUtgPl7aKw==",
           "fileHandlers": [
             {
               "mediaType": "application/rtf",
@@ -617,106 +578,6 @@
             "fr": "assets/ca.kazo.deck/0.1.1/description.fr.md"
           },
           "signature": "fZN5Ye8oBNoJ8t30GThWjMFosx7BfjZOpOIr0voDxt0jSakWd4Y4/2phshmj1odrCsQJbLumzVRnlYBs0oGWGg==",
-          "fileHandlers": [
-            {
-              "mediaType": "application/rtf",
-              "extensions": [
-                ".rtf"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-              "extensions": [
-                ".pptx"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
-              "extensions": [
-                ".ppsx"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/vnd.openxmlformats-officedocument.presentationml.template",
-              "extensions": [
-                ".potx"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-deckcraft",
-              "extensions": [
-                ".deckcraft"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "text/markdown",
-              "extensions": [
-                ".md"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "text/plain",
-              "extensions": [
-                ".txt"
-              ],
-              "actions": [
-                "open"
-              ]
-            }
-          ]
-        },
-        {
-          "version": "0.1.0",
-          "commit": "93467731e53453c120b655c23d85818ac31f0316",
-          "package": "packages/ca.kazo.deck/0.1.0/ca.kazo.deck-0.1.0.kazoapp",
-          "sha256": "798dc19f096cc269aa66a9ceaf8fc3b670e83f89055408b83a70043225641c0e",
-          "size": 15657860,
-          "publishedAt": "2026-11-14T19:06:43+00:00",
-          "capabilities": [
-            "apps.launch",
-            "dialogs.file-open",
-            "dialogs.file-save",
-            "filesystem.private.read",
-            "filesystem.private.write",
-            "filesystem.user-home.read",
-            "filesystem.user-home.write"
-          ],
-          "sdkCompatibility": {
-            "minimumVersion": "3.3.4"
-          },
-          "icon": "assets/ca.kazo.deck/0.1.0/icon.png",
-          "screenshots": [
-            "assets/ca.kazo.deck/0.1.0/screenshots/1.png",
-            "assets/ca.kazo.deck/0.1.0/screenshots/2.png",
-            "assets/ca.kazo.deck/0.1.0/screenshots/3.png"
-          ],
-          "descriptions": {
-            "en": "assets/ca.kazo.deck/0.1.0/description.en.md",
-            "fr": "assets/ca.kazo.deck/0.1.0/description.fr.md"
-          },
-          "signature": "2Rf3SS6ksds4kts\u002BWGSdHfYMTsOhljpV3s6VRbWDnN98tyu9VkwCzdvdwtRMO9gk6HNMJ\u002B3SQeqv3vtZQDd44Q==",
           "fileHandlers": [
             {
               "mediaType": "application/rtf",
@@ -1273,15 +1134,15 @@
       },
       "license": "MIT",
       "repository": "https://github.com/Kazo-ca/Os-App-IRC",
-      "latestVersion": "1.0.3",
+      "latestVersion": "1.0.4",
       "versions": [
         {
-          "version": "1.0.4-beta.1",
-          "commit": "1cfeb27f40f60ed894e77d96fd90ce607511062c",
-          "package": "packages/ca.kazo.irc/1.0.4-beta.1/ca.kazo.irc-1.0.4-beta.1.kazoapp",
-          "sha256": "268387a06b732550f47cea48f5d7a98d3b0321b3c24d03f1d92b9f8cd00d7c52",
-          "size": 146182,
-          "publishedAt": "2026-11-17T19:40:02+00:00",
+          "version": "1.0.4",
+          "commit": "2fc285de2a64dad2c9903b5ec6c29af395fdd594",
+          "package": "packages/ca.kazo.irc/1.0.4/ca.kazo.irc-1.0.4.kazoapp",
+          "sha256": "2d43d7decb99eb5984064eac3b90b12f646776563d37a7bfbd3305fbc8acc907",
+          "size": 146150,
+          "publishedAt": "2026-12-15T01:01:59+00:00",
           "capabilities": [
             "apps.launch",
             "filesystem.private.read",
@@ -1293,19 +1154,19 @@
             "notifications.post"
           ],
           "sdkCompatibility": {
-            "minimumVersion": "3.6.0-preview.1"
+            "minimumVersion": "3.6.1"
           },
-          "icon": "assets/ca.kazo.irc/1.0.4-beta.1/icon.png",
+          "icon": "assets/ca.kazo.irc/1.0.4/icon.png",
           "screenshots": [
-            "assets/ca.kazo.irc/1.0.4-beta.1/screenshots/1.png",
-            "assets/ca.kazo.irc/1.0.4-beta.1/screenshots/2.png",
-            "assets/ca.kazo.irc/1.0.4-beta.1/screenshots/3.png"
+            "assets/ca.kazo.irc/1.0.4/screenshots/1.png",
+            "assets/ca.kazo.irc/1.0.4/screenshots/2.png",
+            "assets/ca.kazo.irc/1.0.4/screenshots/3.png"
           ],
           "descriptions": {
-            "en": "assets/ca.kazo.irc/1.0.4-beta.1/description.en.md",
-            "fr": "assets/ca.kazo.irc/1.0.4-beta.1/description.fr.md"
+            "en": "assets/ca.kazo.irc/1.0.4/description.en.md",
+            "fr": "assets/ca.kazo.irc/1.0.4/description.fr.md"
           },
-          "signature": "2IrWUsFBVZkUisbAlL5YADSj/mTjhU\u002BlahITNBGI7k3ZTw48ruEqK9E/IxxVGEGaAhZuMlZSvpil9bFOhmV1nA=="
+          "signature": "nAJS9GUnrRocQtggxSRS\u002BxA0fPEamI44SU7UGkA8xTAsIPo5PsuqDDAeM/y1YhLYFoCCkXKe3\u002B9Ij5PdzJVyGw=="
         },
         {
           "version": "1.0.3",
@@ -1370,38 +1231,6 @@
             "fr": "assets/ca.kazo.irc/1.0.2/description.fr.md"
           },
           "signature": "v7OyNiKA3D802E3SOl8FD4VL7ABLm1OyWFdPCy8PoPpscB2cQpZeqXUnq\u002BI4LyqWIqe2bbqnrM4wupqvBrYb5w=="
-        },
-        {
-          "version": "1.0.1",
-          "commit": "3b7faf239953be5e6b0e6891a6b513f4720babef",
-          "package": "packages/ca.kazo.irc/1.0.1/ca.kazo.irc-1.0.1.kazoapp",
-          "sha256": "eaf19ddbf427ce727e510ddbf17c679cc363aa53372d02adb71d4e5b2c42a33a",
-          "size": 146148,
-          "publishedAt": "2026-11-11T21:50:08+00:00",
-          "capabilities": [
-            "apps.launch",
-            "filesystem.private.read",
-            "filesystem.private.write",
-            "filesystem.user-home.read",
-            "filesystem.user-home.write",
-            "network.real.access",
-            "network.simulated.write",
-            "notifications.post"
-          ],
-          "sdkCompatibility": {
-            "minimumVersion": "3.2.0"
-          },
-          "icon": "assets/ca.kazo.irc/1.0.1/icon.png",
-          "screenshots": [
-            "assets/ca.kazo.irc/1.0.1/screenshots/1.png",
-            "assets/ca.kazo.irc/1.0.1/screenshots/2.png",
-            "assets/ca.kazo.irc/1.0.1/screenshots/3.png"
-          ],
-          "descriptions": {
-            "en": "assets/ca.kazo.irc/1.0.1/description.en.md",
-            "fr": "assets/ca.kazo.irc/1.0.1/description.fr.md"
-          },
-          "signature": "HpZp3dRCw7M6DBSvqUZeZzOjts0OAhdbLSbWnvfxusMuOK0\u002BCkWMwHySYEOMJb63cKW99FDOqUd3nqLzlL0kEA=="
         }
       ]
     },
@@ -1421,15 +1250,15 @@
       },
       "license": "MIT",
       "repository": "https://github.com/Kazo-ca/Os-App-PDF",
-      "latestVersion": "0.1.2",
+      "latestVersion": "0.2.1",
       "versions": [
         {
-          "version": "0.1.3-beta.1",
-          "commit": "4a6a9d12b3b231e7449a4eb6b888e5e6ecfe8d6c",
-          "package": "packages/ca.kazo.pdf/0.1.3-beta.1/ca.kazo.pdf-0.1.3-beta.1.kazoapp",
-          "sha256": "3632515a3b1cc8ebd7d79983aafcd8bfcfbc5f7af194c2e138213c7028184f1d",
-          "size": 34723121,
-          "publishedAt": "2026-11-18T04:46:27+00:00",
+          "version": "0.2.1",
+          "commit": "2f2afcb1b58c42cf6ff7287c54cab6a407f4aae2",
+          "package": "packages/ca.kazo.pdf/0.2.1/ca.kazo.pdf-0.2.1.kazoapp",
+          "sha256": "f5e835b41af9fbb34f3bcdf0cb9e0cfcdb795fae8b120b5c4aebe4298b7d13f2",
+          "size": 37743897,
+          "publishedAt": "2026-12-15T01:01:59+00:00",
           "capabilities": [
             "apps.launch",
             "dialogs.file-open",
@@ -1440,19 +1269,19 @@
             "filesystem.user-home.write"
           ],
           "sdkCompatibility": {
-            "minimumVersion": "3.6.0-preview.1"
+            "minimumVersion": "3.6.0"
           },
-          "icon": "assets/ca.kazo.pdf/0.1.3-beta.1/icon.png",
+          "icon": "assets/ca.kazo.pdf/0.2.1/icon.png",
           "screenshots": [
-            "assets/ca.kazo.pdf/0.1.3-beta.1/screenshots/1.png",
-            "assets/ca.kazo.pdf/0.1.3-beta.1/screenshots/2.png",
-            "assets/ca.kazo.pdf/0.1.3-beta.1/screenshots/3.png"
+            "assets/ca.kazo.pdf/0.2.1/screenshots/1.png",
+            "assets/ca.kazo.pdf/0.2.1/screenshots/2.png",
+            "assets/ca.kazo.pdf/0.2.1/screenshots/3.png"
           ],
           "descriptions": {
-            "en": "assets/ca.kazo.pdf/0.1.3-beta.1/description.en.md",
-            "fr": "assets/ca.kazo.pdf/0.1.3-beta.1/description.fr.md"
+            "en": "assets/ca.kazo.pdf/0.2.1/description.en.md",
+            "fr": "assets/ca.kazo.pdf/0.2.1/description.fr.md"
           },
-          "signature": "kVHkvKJtNHxtO2QWtoWRtZJKfc7Cx7saAYTKT1U35RW2QkirTryRYl9romgB7jtDCdKUYqox7i8Taac5Oq6I7w==",
+          "signature": "t16\u002BxtRU4jYmLFfWBmvxdmMhqWeQpdi5\u002BFUc7mDwMhPvDQbpSdyl7/idwfqc6oG\u002BGlQMD4l4gTSJMIkBLWFWaQ==",
           "fileHandlers": [
             {
               "mediaType": "application/pdf",
@@ -1551,49 +1380,6 @@
               ]
             }
           ]
-        },
-        {
-          "version": "0.1.0",
-          "commit": "babb51c6806a0484015e6602aa2213d7db70e0e9",
-          "package": "packages/ca.kazo.pdf/0.1.0/ca.kazo.pdf-0.1.0.kazoapp",
-          "sha256": "dcf5efda9e6b85a5b72442d791beff9e00e8981b7bd87db3c01fe4aba68be8af",
-          "size": 34723091,
-          "publishedAt": "2026-11-13T23:42:06+00:00",
-          "capabilities": [
-            "apps.launch",
-            "dialogs.file-open",
-            "dialogs.file-save",
-            "filesystem.private.read",
-            "filesystem.private.write",
-            "filesystem.user-home.read",
-            "filesystem.user-home.write"
-          ],
-          "sdkCompatibility": {
-            "minimumVersion": "3.3.4"
-          },
-          "icon": "assets/ca.kazo.pdf/0.1.0/icon.png",
-          "screenshots": [
-            "assets/ca.kazo.pdf/0.1.0/screenshots/1.png",
-            "assets/ca.kazo.pdf/0.1.0/screenshots/2.png",
-            "assets/ca.kazo.pdf/0.1.0/screenshots/3.png"
-          ],
-          "descriptions": {
-            "en": "assets/ca.kazo.pdf/0.1.0/description.en.md",
-            "fr": "assets/ca.kazo.pdf/0.1.0/description.fr.md"
-          },
-          "signature": "GQSl0\u002B0BD5yYQEum8tWG21uBplOCvrtYs5G4syoqnqxmCiYb92Ka71sXu4tuzeeVN8nIgL9lHLF/MbT67Rt9eg==",
-          "fileHandlers": [
-            {
-              "mediaType": "application/pdf",
-              "extensions": [
-                ".pdf"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            }
-          ]
         }
       ]
     },
@@ -1615,15 +1401,15 @@
       },
       "license": "MIT",
       "repository": "https://github.com/Kazo-ca/Os-App-Photo",
-      "latestVersion": "0.1.2",
+      "latestVersion": "0.2.1",
       "versions": [
         {
-          "version": "0.1.3-beta.1",
-          "commit": "6a444aac3b0a725ca03f970e193190f7462230f9",
-          "package": "packages/ca.kazo.photo/0.1.3-beta.1/ca.kazo.photo-0.1.3-beta.1.kazoapp",
-          "sha256": "9a465cec1197490da7fc0a93f5fc109cffb036fffd33ceb61de7e745358c0afc",
-          "size": 25745563,
-          "publishedAt": "2026-11-18T04:46:27+00:00",
+          "version": "0.2.1",
+          "commit": "c33033a6b41c13e33da277e6c724805bb933e198",
+          "package": "packages/ca.kazo.photo/0.2.1/ca.kazo.photo-0.2.1.kazoapp",
+          "sha256": "0908222da062f9deb21f0a27d6616b743818def68c06e3598ce104b30b0b9450",
+          "size": 38760901,
+          "publishedAt": "2026-12-15T01:01:59+00:00",
           "capabilities": [
             "apps.launch",
             "dialogs.file-open",
@@ -1634,19 +1420,19 @@
             "filesystem.user-home.write"
           ],
           "sdkCompatibility": {
-            "minimumVersion": "3.6.0-preview.1"
+            "minimumVersion": "3.6.0"
           },
-          "icon": "assets/ca.kazo.photo/0.1.3-beta.1/icon.png",
+          "icon": "assets/ca.kazo.photo/0.2.1/icon.png",
           "screenshots": [
-            "assets/ca.kazo.photo/0.1.3-beta.1/screenshots/1.png",
-            "assets/ca.kazo.photo/0.1.3-beta.1/screenshots/2.png",
-            "assets/ca.kazo.photo/0.1.3-beta.1/screenshots/3.png"
+            "assets/ca.kazo.photo/0.2.1/screenshots/1.png",
+            "assets/ca.kazo.photo/0.2.1/screenshots/2.png",
+            "assets/ca.kazo.photo/0.2.1/screenshots/3.png"
           ],
           "descriptions": {
-            "en": "assets/ca.kazo.photo/0.1.3-beta.1/description.en.md",
-            "fr": "assets/ca.kazo.photo/0.1.3-beta.1/description.fr.md"
+            "en": "assets/ca.kazo.photo/0.2.1/description.en.md",
+            "fr": "assets/ca.kazo.photo/0.2.1/description.fr.md"
           },
-          "signature": "kjd6PwBuBNir6kg7l39Z6cT6Dr2n/X5hTDjsp5TW5RGVlJxADXQh51aCHBXnd41U70gDZ8fwn5s6DYXqCvHokA==",
+          "signature": "EVFnhVBE4plxFSUNzkc/6tEXWBroVOJPZAF2Z1isKYBKWoV7YcgcYr9JwfqoYcf/3/0IN3JdkmmDLX4kfZ9tSw==",
           "fileHandlers": [
             {
               "mediaType": "application/dicom",
@@ -3404,602 +3190,6 @@
               ]
             }
           ]
-        },
-        {
-          "version": "0.1.0",
-          "commit": "e085cbca11592937c617544ec2f9ebe6333a1c9e",
-          "package": "packages/ca.kazo.photo/0.1.0/ca.kazo.photo-0.1.0.kazoapp",
-          "sha256": "55aa0ab5dbf51e6c823160aa91afccc9671140c48d5ac2b077319800f25d163f",
-          "size": 25745558,
-          "publishedAt": "2026-11-14T07:58:06+00:00",
-          "capabilities": [
-            "apps.launch",
-            "dialogs.file-open",
-            "dialogs.file-save",
-            "filesystem.private.read",
-            "filesystem.private.write",
-            "filesystem.user-home.read",
-            "filesystem.user-home.write"
-          ],
-          "sdkCompatibility": {
-            "minimumVersion": "3.3.4"
-          },
-          "icon": "assets/ca.kazo.photo/0.1.0/icon.png",
-          "screenshots": [
-            "assets/ca.kazo.photo/0.1.0/screenshots/1.png",
-            "assets/ca.kazo.photo/0.1.0/screenshots/2.png",
-            "assets/ca.kazo.photo/0.1.0/screenshots/3.png"
-          ],
-          "descriptions": {
-            "en": "assets/ca.kazo.photo/0.1.0/description.en.md",
-            "fr": "assets/ca.kazo.photo/0.1.0/description.fr.md"
-          },
-          "signature": "grIG1n9l7wL6PUptqjOSVGkLGv4sUBdKj2UTEMfwK0/50s3ZTTg/5keoOHDStbNirMkOvoeNWUGQtwCgduToZQ==",
-          "fileHandlers": [
-            {
-              "mediaType": "application/dicom",
-              "extensions": [
-                ".dcm",
-                ".dicom",
-                ".dc3"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-adobe-swatch-exchange",
-              "extensions": [
-                ".ase"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-affinity",
-              "extensions": [
-                ".af"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-affinity-designer",
-              "extensions": [
-                ".afdesign"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-affinity-photo",
-              "extensions": [
-                ".afphoto"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-affinity-publisher",
-              "extensions": [
-                ".afpub"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-krita",
-              "extensions": [
-                ".kra"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-krita-archive",
-              "extensions": [
-                ".krz"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-photocraft",
-              "extensions": [
-                ".pcraft"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-photoshop-brush",
-              "extensions": [
-                ".abr"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-photoshop-color-table",
-              "extensions": [
-                ".act"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-photoshop-gradient",
-              "extensions": [
-                ".grd"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-photoshop-large",
-              "extensions": [
-                ".psb"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-photoshop-style",
-              "extensions": [
-                ".asl"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-photoshop-swatches",
-              "extensions": [
-                ".aco"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-photoshop-template",
-              "extensions": [
-                ".psdt"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/bmp",
-              "extensions": [
-                ".bmp"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "image/fits",
-              "extensions": [
-                ".fits",
-                ".fit",
-                ".fts"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/gif",
-              "extensions": [
-                ".gif"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "image/heic",
-              "extensions": [
-                ".heic"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/heif",
-              "extensions": [
-                ".heif",
-                ".hif"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/jpeg",
-              "extensions": [
-                ".jpg",
-                ".jpeg"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "image/openraster",
-              "extensions": [
-                ".ora"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/png",
-              "extensions": [
-                ".png"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "image/qoi",
-              "extensions": [
-                ".qoi"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/svg\u002Bxml",
-              "extensions": [
-                ".svg"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "image/svg\u002Bxml-compressed",
-              "extensions": [
-                ".svgz"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/tiff",
-              "extensions": [
-                ".tif",
-                ".tiff"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/vnd-ms.dds",
-              "extensions": [
-                ".dds"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/vnd.adobe.photoshop",
-              "extensions": [
-                ".psd"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/vnd.microsoft.icon",
-              "extensions": [
-                ".ico"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/vnd.radiance",
-              "extensions": [
-                ".hdr"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/webp",
-              "extensions": [
-                ".webp"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "image/x-adobe-dng",
-              "extensions": [
-                ".dng"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-canon-cr2",
-              "extensions": [
-                ".cr2"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-canon-cr3",
-              "extensions": [
-                ".cr3"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-cineon",
-              "extensions": [
-                ".cin"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-compressed-xcf",
-              "extensions": [
-                ".xcfgz"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-dpx",
-              "extensions": [
-                ".dpx"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-exr",
-              "extensions": [
-                ".exr"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-fuji-raf",
-              "extensions": [
-                ".raf"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-iff",
-              "extensions": [
-                ".iff",
-                ".lbm",
-                ".ilbm"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-nikon-nef",
-              "extensions": [
-                ".nef"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-nikon-nrw",
-              "extensions": [
-                ".nrw"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-olympus-orf",
-              "extensions": [
-                ".orf"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-paintdotnet",
-              "extensions": [
-                ".pdn"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-panasonic-rw2",
-              "extensions": [
-                ".rw2"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-pentax-pef",
-              "extensions": [
-                ".pef"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-portable-arbitrarymap",
-              "extensions": [
-                ".pam"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-portable-bitmap",
-              "extensions": [
-                ".pbm"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-portable-floatmap",
-              "extensions": [
-                ".pfm"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-portable-graymap",
-              "extensions": [
-                ".pgm"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-portable-pixmap",
-              "extensions": [
-                ".ppm"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-sony-arw",
-              "extensions": [
-                ".arw"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-tga",
-              "extensions": [
-                ".tga"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-xcf",
-              "extensions": [
-                ".xcf"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            }
-          ]
         }
       ]
     },
@@ -4020,15 +3210,15 @@
       },
       "license": "MIT",
       "repository": "https://github.com/Kazo-ca/Os-App-Spreadsheets",
-      "latestVersion": "0.1.2",
+      "latestVersion": "0.2.1",
       "versions": [
         {
-          "version": "0.1.3-beta.1",
-          "commit": "7ae869c46ebcfe9e1f6b6d88dc9fdfef415f1943",
-          "package": "packages/ca.kazo.spreadsheets/0.1.3-beta.1/ca.kazo.spreadsheets-0.1.3-beta.1.kazoapp",
-          "sha256": "12ff327d0705aa7cbcdbb370d64e44e7bc52e9bee6b22e017b3ffa0b8647122d",
-          "size": 9884079,
-          "publishedAt": "2026-11-18T04:46:27+00:00",
+          "version": "0.2.1",
+          "commit": "c7b581ee04dc44161281ecc4c1768ea878f77a32",
+          "package": "packages/ca.kazo.spreadsheets/0.2.1/ca.kazo.spreadsheets-0.2.1.kazoapp",
+          "sha256": "d5541a667630ae1b14e06d019a3cbf58af035bb5d8194c3d1387e6ef45191735",
+          "size": 9997177,
+          "publishedAt": "2026-12-15T01:01:59+00:00",
           "capabilities": [
             "apps.launch",
             "dialogs.file-open",
@@ -4039,19 +3229,19 @@
             "filesystem.user-home.write"
           ],
           "sdkCompatibility": {
-            "minimumVersion": "3.6.0-preview.1"
+            "minimumVersion": "3.6.0"
           },
-          "icon": "assets/ca.kazo.spreadsheets/0.1.3-beta.1/icon.png",
+          "icon": "assets/ca.kazo.spreadsheets/0.2.1/icon.png",
           "screenshots": [
-            "assets/ca.kazo.spreadsheets/0.1.3-beta.1/screenshots/1.png",
-            "assets/ca.kazo.spreadsheets/0.1.3-beta.1/screenshots/2.png",
-            "assets/ca.kazo.spreadsheets/0.1.3-beta.1/screenshots/3.png"
+            "assets/ca.kazo.spreadsheets/0.2.1/screenshots/1.png",
+            "assets/ca.kazo.spreadsheets/0.2.1/screenshots/2.png",
+            "assets/ca.kazo.spreadsheets/0.2.1/screenshots/3.png"
           ],
           "descriptions": {
-            "en": "assets/ca.kazo.spreadsheets/0.1.3-beta.1/description.en.md",
-            "fr": "assets/ca.kazo.spreadsheets/0.1.3-beta.1/description.fr.md"
+            "en": "assets/ca.kazo.spreadsheets/0.2.1/description.en.md",
+            "fr": "assets/ca.kazo.spreadsheets/0.2.1/description.fr.md"
           },
-          "signature": "4lLYLB3tsgYE8hkdKWK0gCnLRWu5xHo66jsj6m3C/4KPus8IlAZmZE95QZZyveMDDFHKwZq\u002B4X7dT4CAh2ea9A==",
+          "signature": "eUO4\u002Bn\u002BB95xRSfW76vKbWdMPIepXbfGoOCR1GEuob6VhjFi9Wxq4yaeAEMzPZV1AfuM\u002BHBQseoGuMoGRnSQUAA==",
           "fileHandlers": [
             {
               "mediaType": "application/json",
@@ -4414,137 +3604,6 @@
               ]
             }
           ]
-        },
-        {
-          "version": "0.1.0",
-          "commit": "5d757d37c15a59a49d605d9ab75be9be9284d5d4",
-          "package": "packages/ca.kazo.spreadsheets/0.1.0/ca.kazo.spreadsheets-0.1.0.kazoapp",
-          "sha256": "9f9eaa954a281450033636643c404154dfa44b11e50c02a27f6d19b4dff1c567",
-          "size": 9884043,
-          "publishedAt": "2026-11-13T16:08:36+00:00",
-          "capabilities": [
-            "apps.launch",
-            "dialogs.file-open",
-            "dialogs.file-save",
-            "filesystem.private.read",
-            "filesystem.private.write",
-            "filesystem.user-home.read",
-            "filesystem.user-home.write"
-          ],
-          "sdkCompatibility": {
-            "minimumVersion": "3.3.3"
-          },
-          "icon": "assets/ca.kazo.spreadsheets/0.1.0/icon.png",
-          "screenshots": [
-            "assets/ca.kazo.spreadsheets/0.1.0/screenshots/1.png",
-            "assets/ca.kazo.spreadsheets/0.1.0/screenshots/2.png",
-            "assets/ca.kazo.spreadsheets/0.1.0/screenshots/3.png"
-          ],
-          "descriptions": {
-            "en": "assets/ca.kazo.spreadsheets/0.1.0/description.en.md",
-            "fr": "assets/ca.kazo.spreadsheets/0.1.0/description.fr.md"
-          },
-          "signature": "KY0Fkb2zmw7pamklJRRCAor2sjOdtSIR3QXi3PymFYWMKlKmV2ccrbYn9xhWF\u002BE6b2/wyLnsSwXZPES0/TQuYw==",
-          "fileHandlers": [
-            {
-              "mediaType": "application/json",
-              "extensions": [
-                ".json"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "application/vnd.ms-excel",
-              "extensions": [
-                ".xls"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/vnd.ms-excel.sheet.binary.macroEnabled.12",
-              "extensions": [
-                ".xlsb"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/vnd.ms-excel.sheet.macroEnabled.12",
-              "extensions": [
-                ".xlsm"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/vnd.oasis.opendocument.spreadsheet",
-              "extensions": [
-                ".ods"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-              "extensions": [
-                ".xlsx"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-sylk",
-              "extensions": [
-                ".slk"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "text/csv",
-              "extensions": [
-                ".csv"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "text/plain",
-              "extensions": [
-                ".txt"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "text/tab-separated-values",
-              "extensions": [
-                ".tsv"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            }
-          ]
         }
       ]
     },
@@ -4566,8 +3625,152 @@
       },
       "license": "MIT",
       "repository": "https://github.com/Kazo-ca/Os-App-Vector",
-      "latestVersion": "0.1.2",
+      "latestVersion": "0.2.1",
       "versions": [
+        {
+          "version": "0.2.1",
+          "commit": "0459d4c63b426dcfc22e381804817a4240356c16",
+          "package": "packages/ca.kazo.vector/0.2.1/ca.kazo.vector-0.2.1.kazoapp",
+          "sha256": "a61e565212a7bcc73981292bc78f074a45cef434083a1ca33f733d82ec71da0f",
+          "size": 33260365,
+          "publishedAt": "2026-12-15T01:01:59+00:00",
+          "capabilities": [
+            "apps.launch",
+            "dialogs.file-open",
+            "dialogs.file-save",
+            "filesystem.private.read",
+            "filesystem.private.write",
+            "filesystem.user-home.read",
+            "filesystem.user-home.write"
+          ],
+          "sdkCompatibility": {
+            "minimumVersion": "3.6.0"
+          },
+          "icon": "assets/ca.kazo.vector/0.2.1/icon.png",
+          "screenshots": [
+            "assets/ca.kazo.vector/0.2.1/screenshots/1.png",
+            "assets/ca.kazo.vector/0.2.1/screenshots/2.png",
+            "assets/ca.kazo.vector/0.2.1/screenshots/3.png"
+          ],
+          "descriptions": {
+            "en": "assets/ca.kazo.vector/0.2.1/description.en.md",
+            "fr": "assets/ca.kazo.vector/0.2.1/description.fr.md"
+          },
+          "signature": "3uIaPuQP\u002BywZEc8SBoywVFeurhyskKwCOaEqvICVaTzXKtYQZDPJ9kU0Z/igITAJTnJtNoLZDGF\u002BAhUQiRmkZA==",
+          "fileHandlers": [
+            {
+              "mediaType": "application/illustrator",
+              "extensions": [
+                ".ai"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/pdf",
+              "extensions": [
+                ".pdf"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "application/postscript",
+              "extensions": [
+                ".eps",
+                ".epsf",
+                ".ps"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/x-affinity-designer",
+              "extensions": [
+                ".afdesign"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "application/x-illustrator-template",
+              "extensions": [
+                ".ait"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/x-vectorcraft",
+              "extensions": [
+                ".vectorcraft"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/x-vectorcraft-template",
+              "extensions": [
+                ".vctemplate"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/emf",
+              "extensions": [
+                ".emf"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/svg\u002Bxml",
+              "extensions": [
+                ".svg",
+                ".svgz"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/vnd.dxf",
+              "extensions": [
+                ".dxf"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/wmf",
+              "extensions": [
+                ".wmf"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            }
+          ]
+        },
         {
           "version": "0.1.2",
           "commit": "4bd0467784d575fbdd89b5d935315a247399b7df",
@@ -4855,150 +4058,6 @@
               ]
             }
           ]
-        },
-        {
-          "version": "0.1.0",
-          "commit": "f1d05146e60aec116f9b4de2929d2a6dbebd4a85",
-          "package": "packages/ca.kazo.vector/0.1.0/ca.kazo.vector-0.1.0.kazoapp",
-          "sha256": "f4fc3aab6944c0c85974755393ebebcd151a1b6b3eca4437c54c341e498d444c",
-          "size": 30491261,
-          "publishedAt": "2026-11-14T19:56:19+00:00",
-          "capabilities": [
-            "apps.launch",
-            "dialogs.file-open",
-            "dialogs.file-save",
-            "filesystem.private.read",
-            "filesystem.private.write",
-            "filesystem.user-home.read",
-            "filesystem.user-home.write"
-          ],
-          "sdkCompatibility": {
-            "minimumVersion": "3.3.4"
-          },
-          "icon": "assets/ca.kazo.vector/0.1.0/icon.png",
-          "screenshots": [
-            "assets/ca.kazo.vector/0.1.0/screenshots/1.png",
-            "assets/ca.kazo.vector/0.1.0/screenshots/2.png",
-            "assets/ca.kazo.vector/0.1.0/screenshots/3.png"
-          ],
-          "descriptions": {
-            "en": "assets/ca.kazo.vector/0.1.0/description.en.md",
-            "fr": "assets/ca.kazo.vector/0.1.0/description.fr.md"
-          },
-          "signature": "5/gnwlqlNzxs8vtSNKt8s5HJEJZLHImReyX8myKUK6oIGLxe0g41fgMmpo/tVIPc1IidzCPWHgY1BQJvipP9CA==",
-          "fileHandlers": [
-            {
-              "mediaType": "application/illustrator",
-              "extensions": [
-                ".ai"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/pdf",
-              "extensions": [
-                ".pdf"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "application/postscript",
-              "extensions": [
-                ".eps",
-                ".epsf",
-                ".ps"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-affinity-designer",
-              "extensions": [
-                ".afdesign"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "application/x-illustrator-template",
-              "extensions": [
-                ".ait"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-vectorcraft",
-              "extensions": [
-                ".vectorcraft"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-vectorcraft-template",
-              "extensions": [
-                ".vctemplate"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/emf",
-              "extensions": [
-                ".emf"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/svg\u002Bxml",
-              "extensions": [
-                ".svg",
-                ".svgz"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/vnd.dxf",
-              "extensions": [
-                ".dxf"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/wmf",
-              "extensions": [
-                ".wmf"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            }
-          ]
         }
       ]
     },
@@ -5021,8 +4080,152 @@
       },
       "license": "MIT",
       "repository": "https://github.com/Kazo-ca/Os-App-Webamp",
-      "latestVersion": "1.1.3",
+      "latestVersion": "1.1.4",
       "versions": [
+        {
+          "version": "1.1.4",
+          "commit": "180909b3d01357d56359a463bf15a181ceb82e07",
+          "package": "packages/ca.kazo.webamp/1.1.4/ca.kazo.webamp-1.1.4.kazoapp",
+          "sha256": "c4213c077f7e91c64c984589fffd9d3bdb20334c5ca3352ffdd017793b3bb337",
+          "size": 637444,
+          "publishedAt": "2026-12-15T01:01:59+00:00",
+          "capabilities": [
+            "dialogs.file-open",
+            "dialogs.file-save",
+            "dialogs.folder-select",
+            "filesystem.private.read",
+            "filesystem.private.write",
+            "filesystem.user-home.read",
+            "filesystem.user-home.write",
+            "notifications.post",
+            "shell.context-menu"
+          ],
+          "sdkCompatibility": {
+            "minimumVersion": "3.6.1"
+          },
+          "icon": "assets/ca.kazo.webamp/1.1.4/icon.png",
+          "screenshots": [
+            "assets/ca.kazo.webamp/1.1.4/screenshots/1.png",
+            "assets/ca.kazo.webamp/1.1.4/screenshots/2.png",
+            "assets/ca.kazo.webamp/1.1.4/screenshots/3.png"
+          ],
+          "descriptions": {
+            "en": "assets/ca.kazo.webamp/1.1.4/description.en.md",
+            "fr": "assets/ca.kazo.webamp/1.1.4/description.fr.md"
+          },
+          "signature": "xCcizznEiv21c2piKzd7NWQRy3jJE9tyDDLTfGSiO/mAId9ESmxo0FBq0UB5ywi4iLmBTH2apHVn87r4V\u002BsLrA==",
+          "fileHandlers": [
+            {
+              "mediaType": "application/vnd.apple.mpegurl",
+              "extensions": [
+                ".m3u8"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "application/x-winamp-skin",
+              "extensions": [
+                ".wsz"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "audio/aac",
+              "extensions": [
+                ".aac"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "audio/flac",
+              "extensions": [
+                ".flac"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "audio/mp4",
+              "extensions": [
+                ".m4a"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "audio/mpeg",
+              "extensions": [
+                ".mp3"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "audio/ogg",
+              "extensions": [
+                ".ogg",
+                ".oga"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "audio/opus",
+              "extensions": [
+                ".opus"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "audio/wav",
+              "extensions": [
+                ".wav"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "audio/webm",
+              "extensions": [
+                ".weba"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "audio/x-mpegurl",
+              "extensions": [
+                ".m3u"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "audio/x-scpls",
+              "extensions": [
+                ".pls"
+              ],
+              "actions": [
+                "open"
+              ]
+            }
+          ]
+        },
         {
           "version": "1.1.3",
           "commit": "f6c01b66f10c92ac4b11fb0b03d3e256708aa5d7",
@@ -5199,150 +4402,6 @@
             "fr": "assets/ca.kazo.webamp/1.1.2/description.fr.md"
           },
           "signature": "dIOJUartPvCsZXpTDtSkBUr\u002BXntK/Sme2fP5cxlzzaadigrPh6X4iNp0NdoxuqiWG1tPaOBMLDvDj276kAx4Kw==",
-          "fileHandlers": [
-            {
-              "mediaType": "application/vnd.apple.mpegurl",
-              "extensions": [
-                ".m3u8"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "application/x-winamp-skin",
-              "extensions": [
-                ".wsz"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "audio/aac",
-              "extensions": [
-                ".aac"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "audio/flac",
-              "extensions": [
-                ".flac"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "audio/mp4",
-              "extensions": [
-                ".m4a"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "audio/mpeg",
-              "extensions": [
-                ".mp3"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "audio/ogg",
-              "extensions": [
-                ".ogg",
-                ".oga"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "audio/opus",
-              "extensions": [
-                ".opus"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "audio/wav",
-              "extensions": [
-                ".wav"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "audio/webm",
-              "extensions": [
-                ".weba"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "audio/x-mpegurl",
-              "extensions": [
-                ".m3u"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "audio/x-scpls",
-              "extensions": [
-                ".pls"
-              ],
-              "actions": [
-                "open"
-              ]
-            }
-          ]
-        },
-        {
-          "version": "1.1.0",
-          "commit": "99567cd027cfa9e1428db6d0903a96bc5ab526fd",
-          "package": "packages/ca.kazo.webamp/1.1.0/ca.kazo.webamp-1.1.0.kazoapp",
-          "sha256": "c7631b9ff2cc43bd53554b8b8a0a4281f3da8a42aebdd01869ef9d15ee260b1c",
-          "size": 637456,
-          "publishedAt": "2026-11-08T04:55:12+00:00",
-          "capabilities": [
-            "dialogs.file-open",
-            "dialogs.file-save",
-            "dialogs.folder-select",
-            "filesystem.private.read",
-            "filesystem.private.write",
-            "filesystem.user-home.read",
-            "filesystem.user-home.write",
-            "notifications.post",
-            "shell.context-menu"
-          ],
-          "sdkCompatibility": {
-            "minimumVersion": "3.1.0"
-          },
-          "icon": "assets/ca.kazo.webamp/1.1.0/icon.png",
-          "screenshots": [
-            "assets/ca.kazo.webamp/1.1.0/screenshots/1.png",
-            "assets/ca.kazo.webamp/1.1.0/screenshots/2.png",
-            "assets/ca.kazo.webamp/1.1.0/screenshots/3.png"
-          ],
-          "descriptions": {
-            "en": "assets/ca.kazo.webamp/1.1.0/description.en.md",
-            "fr": "assets/ca.kazo.webamp/1.1.0/description.fr.md"
-          },
-          "signature": "bUHOnnUBDo9dGJfxuRYDu\u002BVDGkMkHywvZT47sYs3VgBUICo6x97QUkQjt1P\u002BPJf4PMeBAmkANzZX652a9f6CGQ==",
           "fileHandlers": [
             {
               "mediaType": "application/vnd.apple.mpegurl",
