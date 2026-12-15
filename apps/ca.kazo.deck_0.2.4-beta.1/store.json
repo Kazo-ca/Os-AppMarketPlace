@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/Kazo-ca/Os-App-Deck",
+  "project": "src/Kazo.Deck/Kazo.Deck.csproj",
+  "category": "productivity",
+  "tags": [
+    "presentation",
+    "slides",
+    "slide-show",
+    "pptx",
+    "office"
+  ],
+  "license": "MIT",
+  "commit": "43fe053703bac85ccc7aa73a6e7e1cf819b704fc"
+}
