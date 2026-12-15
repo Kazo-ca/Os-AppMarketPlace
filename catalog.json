@@ -1401,8 +1401,604 @@
       },
       "license": "MIT",
       "repository": "https://github.com/Kazo-ca/Os-App-Photo",
-      "latestVersion": "0.2.1",
+      "latestVersion": "0.2.3",
       "versions": [
+        {
+          "version": "0.2.3",
+          "commit": "2ab091a760ca088f985699609de65489834741b0",
+          "package": "packages/ca.kazo.photo/0.2.3/ca.kazo.photo-0.2.3.kazoapp",
+          "sha256": "5ad324fca87be79f43233646a3971c0071d8d0b32475e9dc654793db6de2fada",
+          "size": 38807291,
+          "publishedAt": "2026-12-15T04:22:40+00:00",
+          "capabilities": [
+            "apps.launch",
+            "dialogs.file-open",
+            "dialogs.file-save",
+            "filesystem.private.read",
+            "filesystem.private.write",
+            "filesystem.user-home.read",
+            "filesystem.user-home.write"
+          ],
+          "sdkCompatibility": {
+            "minimumVersion": "3.8.0"
+          },
+          "icon": "assets/ca.kazo.photo/0.2.3/icon.png",
+          "screenshots": [
+            "assets/ca.kazo.photo/0.2.3/screenshots/1.png",
+            "assets/ca.kazo.photo/0.2.3/screenshots/2.png",
+            "assets/ca.kazo.photo/0.2.3/screenshots/3.png"
+          ],
+          "descriptions": {
+            "en": "assets/ca.kazo.photo/0.2.3/description.en.md",
+            "fr": "assets/ca.kazo.photo/0.2.3/description.fr.md"
+          },
+          "signature": "mi0shfDs1OF3I3HKPbRRE5Xxk/oGOH5k6LaTC3OCTaAGODxIGho7lT1pMGLr64l1d5\u002B2NwJsqPzcONMvQuxukw==",
+          "fileHandlers": [
+            {
+              "mediaType": "application/dicom",
+              "extensions": [
+                ".dcm",
+                ".dicom",
+                ".dc3"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/x-adobe-swatch-exchange",
+              "extensions": [
+                ".ase"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/x-affinity",
+              "extensions": [
+                ".af"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/x-affinity-designer",
+              "extensions": [
+                ".afdesign"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/x-affinity-photo",
+              "extensions": [
+                ".afphoto"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/x-affinity-publisher",
+              "extensions": [
+                ".afpub"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/x-krita",
+              "extensions": [
+                ".kra"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/x-krita-archive",
+              "extensions": [
+                ".krz"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/x-photocraft",
+              "extensions": [
+                ".pcraft"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/x-photoshop-brush",
+              "extensions": [
+                ".abr"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/x-photoshop-color-table",
+              "extensions": [
+                ".act"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/x-photoshop-gradient",
+              "extensions": [
+                ".grd"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/x-photoshop-large",
+              "extensions": [
+                ".psb"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/x-photoshop-style",
+              "extensions": [
+                ".asl"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/x-photoshop-swatches",
+              "extensions": [
+                ".aco"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "application/x-photoshop-template",
+              "extensions": [
+                ".psdt"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/bmp",
+              "extensions": [
+                ".bmp"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "image/fits",
+              "extensions": [
+                ".fits",
+                ".fit",
+                ".fts"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/gif",
+              "extensions": [
+                ".gif"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "image/heic",
+              "extensions": [
+                ".heic"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/heif",
+              "extensions": [
+                ".heif",
+                ".hif"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/jpeg",
+              "extensions": [
+                ".jpg",
+                ".jpeg"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "image/openraster",
+              "extensions": [
+                ".ora"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/png",
+              "extensions": [
+                ".png"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "image/qoi",
+              "extensions": [
+                ".qoi"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/svg\u002Bxml",
+              "extensions": [
+                ".svg"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "image/svg\u002Bxml-compressed",
+              "extensions": [
+                ".svgz"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/tiff",
+              "extensions": [
+                ".tif",
+                ".tiff"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/vnd-ms.dds",
+              "extensions": [
+                ".dds"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/vnd.adobe.photoshop",
+              "extensions": [
+                ".psd"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/vnd.microsoft.icon",
+              "extensions": [
+                ".ico"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/vnd.radiance",
+              "extensions": [
+                ".hdr"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/webp",
+              "extensions": [
+                ".webp"
+              ],
+              "actions": [
+                "open"
+              ]
+            },
+            {
+              "mediaType": "image/x-adobe-dng",
+              "extensions": [
+                ".dng"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-canon-cr2",
+              "extensions": [
+                ".cr2"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-canon-cr3",
+              "extensions": [
+                ".cr3"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-cineon",
+              "extensions": [
+                ".cin"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-compressed-xcf",
+              "extensions": [
+                ".xcfgz"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-dpx",
+              "extensions": [
+                ".dpx"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-exr",
+              "extensions": [
+                ".exr"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-fuji-raf",
+              "extensions": [
+                ".raf"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-iff",
+              "extensions": [
+                ".iff",
+                ".lbm",
+                ".ilbm"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-nikon-nef",
+              "extensions": [
+                ".nef"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-nikon-nrw",
+              "extensions": [
+                ".nrw"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-olympus-orf",
+              "extensions": [
+                ".orf"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-paintdotnet",
+              "extensions": [
+                ".pdn"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-panasonic-rw2",
+              "extensions": [
+                ".rw2"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-pentax-pef",
+              "extensions": [
+                ".pef"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-portable-arbitrarymap",
+              "extensions": [
+                ".pam"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-portable-bitmap",
+              "extensions": [
+                ".pbm"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-portable-floatmap",
+              "extensions": [
+                ".pfm"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-portable-graymap",
+              "extensions": [
+                ".pgm"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-portable-pixmap",
+              "extensions": [
+                ".ppm"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-sony-arw",
+              "extensions": [
+                ".arw"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-tga",
+              "extensions": [
+                ".tga"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            },
+            {
+              "mediaType": "image/x-xcf",
+              "extensions": [
+                ".xcf"
+              ],
+              "actions": [
+                "open",
+                "edit"
+              ]
+            }
+          ]
+        },
         {
           "version": "0.2.1",
           "commit": "c33033a6b41c13e33da277e6c724805bb933e198",
@@ -2029,602 +2625,6 @@
             "fr": "assets/ca.kazo.photo/0.1.2/description.fr.md"
           },
           "signature": "nQz2kJK6uuiE71UZXX0jbHtFoA11hPeMBjIeO\u002BGePO8oY0\u002Bhww/FlLm1e9E3/SadljFueX81AEKegIHHcMG14w==",
-          "fileHandlers": [
-            {
-              "mediaType": "application/dicom",
-              "extensions": [
-                ".dcm",
-                ".dicom",
-                ".dc3"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-adobe-swatch-exchange",
-              "extensions": [
-                ".ase"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-affinity",
-              "extensions": [
-                ".af"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-affinity-designer",
-              "extensions": [
-                ".afdesign"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-affinity-photo",
-              "extensions": [
-                ".afphoto"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-affinity-publisher",
-              "extensions": [
-                ".afpub"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-krita",
-              "extensions": [
-                ".kra"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-krita-archive",
-              "extensions": [
-                ".krz"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-photocraft",
-              "extensions": [
-                ".pcraft"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-photoshop-brush",
-              "extensions": [
-                ".abr"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-photoshop-color-table",
-              "extensions": [
-                ".act"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-photoshop-gradient",
-              "extensions": [
-                ".grd"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-photoshop-large",
-              "extensions": [
-                ".psb"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-photoshop-style",
-              "extensions": [
-                ".asl"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-photoshop-swatches",
-              "extensions": [
-                ".aco"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "application/x-photoshop-template",
-              "extensions": [
-                ".psdt"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/bmp",
-              "extensions": [
-                ".bmp"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "image/fits",
-              "extensions": [
-                ".fits",
-                ".fit",
-                ".fts"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/gif",
-              "extensions": [
-                ".gif"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "image/heic",
-              "extensions": [
-                ".heic"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/heif",
-              "extensions": [
-                ".heif",
-                ".hif"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/jpeg",
-              "extensions": [
-                ".jpg",
-                ".jpeg"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "image/openraster",
-              "extensions": [
-                ".ora"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/png",
-              "extensions": [
-                ".png"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "image/qoi",
-              "extensions": [
-                ".qoi"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/svg\u002Bxml",
-              "extensions": [
-                ".svg"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "image/svg\u002Bxml-compressed",
-              "extensions": [
-                ".svgz"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/tiff",
-              "extensions": [
-                ".tif",
-                ".tiff"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/vnd-ms.dds",
-              "extensions": [
-                ".dds"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/vnd.adobe.photoshop",
-              "extensions": [
-                ".psd"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/vnd.microsoft.icon",
-              "extensions": [
-                ".ico"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/vnd.radiance",
-              "extensions": [
-                ".hdr"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/webp",
-              "extensions": [
-                ".webp"
-              ],
-              "actions": [
-                "open"
-              ]
-            },
-            {
-              "mediaType": "image/x-adobe-dng",
-              "extensions": [
-                ".dng"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-canon-cr2",
-              "extensions": [
-                ".cr2"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-canon-cr3",
-              "extensions": [
-                ".cr3"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-cineon",
-              "extensions": [
-                ".cin"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-compressed-xcf",
-              "extensions": [
-                ".xcfgz"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-dpx",
-              "extensions": [
-                ".dpx"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-exr",
-              "extensions": [
-                ".exr"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-fuji-raf",
-              "extensions": [
-                ".raf"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-iff",
-              "extensions": [
-                ".iff",
-                ".lbm",
-                ".ilbm"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-nikon-nef",
-              "extensions": [
-                ".nef"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-nikon-nrw",
-              "extensions": [
-                ".nrw"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-olympus-orf",
-              "extensions": [
-                ".orf"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-paintdotnet",
-              "extensions": [
-                ".pdn"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-panasonic-rw2",
-              "extensions": [
-                ".rw2"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-pentax-pef",
-              "extensions": [
-                ".pef"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-portable-arbitrarymap",
-              "extensions": [
-                ".pam"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-portable-bitmap",
-              "extensions": [
-                ".pbm"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-portable-floatmap",
-              "extensions": [
-                ".pfm"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-portable-graymap",
-              "extensions": [
-                ".pgm"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-portable-pixmap",
-              "extensions": [
-                ".ppm"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-sony-arw",
-              "extensions": [
-                ".arw"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-tga",
-              "extensions": [
-                ".tga"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            },
-            {
-              "mediaType": "image/x-xcf",
-              "extensions": [
-                ".xcf"
-              ],
-              "actions": [
-                "open",
-                "edit"
-              ]
-            }
-          ]
-        },
-        {
-          "version": "0.1.1",
-          "commit": "f0f548edb0b06a0b692b44a7940de5ff7dbc3df8",
-          "package": "packages/ca.kazo.photo/0.1.1/ca.kazo.photo-0.1.1.kazoapp",
-          "sha256": "d321e98f229ecd13ff693ebb43857c39d41f1d5ef6eebb400ea1e51fa0636f09",
-          "size": 25745547,
-          "publishedAt": "2026-11-15T21:56:28+00:00",
-          "capabilities": [
-            "apps.launch",
-            "dialogs.file-open",
-            "dialogs.file-save",
-            "filesystem.private.read",
-            "filesystem.private.write",
-            "filesystem.user-home.read",
-            "filesystem.user-home.write"
-          ],
-          "sdkCompatibility": {
-            "minimumVersion": "3.4.0"
-          },
-          "icon": "assets/ca.kazo.photo/0.1.1/icon.png",
-          "screenshots": [
-            "assets/ca.kazo.photo/0.1.1/screenshots/1.png",
-            "assets/ca.kazo.photo/0.1.1/screenshots/2.png",
-            "assets/ca.kazo.photo/0.1.1/screenshots/3.png"
-          ],
-          "descriptions": {
-            "en": "assets/ca.kazo.photo/0.1.1/description.en.md",
-            "fr": "assets/ca.kazo.photo/0.1.1/description.fr.md"
-          },
-          "signature": "qerljNLpxhlOjQLegudG/xDJxfDl2l0WUBMqq\u002B0h5z9xRTMkt9aCeK4Oa09Mm9pz1wMyHuulcsUtaF7Q4R\u002BLwA==",
           "fileHandlers": [
             {
               "mediaType": "application/dicom",
