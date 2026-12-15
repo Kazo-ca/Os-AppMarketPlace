@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/Kazo-ca/Os-App-Fig",
+  "project": "src/Kazo.Fig/Kazo.Fig.csproj",
+  "category": "graphics",
+  "tags": [
+    "design",
+    "prototype",
+    "ui",
+    "figcraft"
+  ],
+  "license": "MIT",
+  "commit": "71ab52b8d88d942c24fc562eb178441ef92bcf23"
+}
