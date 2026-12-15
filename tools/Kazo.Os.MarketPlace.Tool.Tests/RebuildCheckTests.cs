@@ -1,6 +1,7 @@
 namespace Kazo.Os.MarketPlace.Tests;
 
 /// <summary>The "rebuild only" check (ADR 0271 §5 of Kazo-ca/Os).</summary>
+[Collection(ConsoleCollection.Name)]
 public sealed class RebuildCheckTests : IDisposable
 {
     private const string BumpDiff = """
