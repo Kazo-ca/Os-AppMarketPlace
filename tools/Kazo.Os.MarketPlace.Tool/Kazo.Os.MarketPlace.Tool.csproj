@@ -18,7 +18,7 @@
   </PropertyGroup>
 
   <PropertyGroup>
-    <!-- The Kazo OS repository (Kazo-ca/Os), a submodule pinned to the commit of its v3.5.0 tag (driveProviders, ADR 0282). -->
+    <!-- The Kazo OS repository (Kazo-ca/Os), a submodule pinned to the commit of its v3.8.0 tag (fileHandlers icon; driveProviders since v3.5.0, ADR 0282). -->
     <KazoOsRoot>$(MSBuildThisFileDirectory)../../external/KazoOs/wasm2/KazoOs/</KazoOsRoot>
   </PropertyGroup>
 
