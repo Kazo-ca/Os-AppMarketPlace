@@ -1,5 +1,6 @@
 namespace Kazo.Os.MarketPlace.Tests;
 
+[Collection(ConsoleCollection.Name)]
 public sealed class ProgramTests : IDisposable
 {
     private readonly TestCatalog catalog = new();
