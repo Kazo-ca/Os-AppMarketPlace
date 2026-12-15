@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/Kazo-ca/Os-App-Photo",
+  "project": "src/Kazo.Photo/Kazo.Photo.csproj",
+  "category": "graphics",
+  "tags": [
+    "image-editor",
+    "photo",
+    "layers",
+    "psd",
+    "graphics"
+  ],
+  "license": "MIT",
+  "commit": "2ab091a760ca088f985699609de65489834741b0"
+}
