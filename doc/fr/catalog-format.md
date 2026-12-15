@@ -34,7 +34,9 @@ L'outil `tools/Kazo.Os.MarketPlace.Tool` lit les manifestes avec `AppManifestJso
 `AppManifestValidator`, et les paquets avec `AppPackage.Read` : ce sont les classes de Kazo OS
 elles-mêmes, donc le catalogue applique exactement les règles de l'OS à l'installation. L'outil
 compile les deux bibliothèques depuis le sous-module `external/KazoOs` (`https://github.com/Kazo-ca/Os`),
-sur le tag `v3.5.0` (2026-11-17 : les manifestes de Kazo OS 3.5.0 ont le champ `driveProviders` de
+sur le tag `v3.8.0` (2026-12-15 : les manifestes de Kazo OS 3.7.0 et suivantes peuvent déclarer
+une `icon` par gestionnaire de fichiers, que la lecture stricte de 3.5.0 refusait ; depuis le
+2026-11-17, les manifestes de Kazo OS 3.5.0 ont le champ `driveProviders` de
 l'[ADR 0282](https://github.com/Kazo-ca/Os/blob/main/doc/fr/wasm/dev/adr/0282-third-party-drive-providers.md), que la lecture stricte des versions antérieures refusait, et son validateur le
 vérifie ; voir [Fournisseurs de lecteur](#fournisseurs-de-lecteur-adr-0282)). Chaque avancée du
 sous-module apporte les règles de cette version de Kazo OS : le validateur de manifeste, les noms
@@ -391,6 +393,12 @@ GitHub Actions, les erreurs deviennent des annotations sur les fichiers de la PR
   est fourni par une autre app est refusée (décision de Benoit, 2026-11-17, choix A sur trois :
   refuser, avertir, rien). Cela ne concerne que les types de lecteur : la protection contre une
   app publiée sous l'identifiant d'une autre est une étude à part.
+
+- Kazo OS 3.8.0 (2026-12-15) : le sous-module passe de `v3.5.0` à `v3.8.0`. Les apps compilées
+  avec le SDK actuel déclarent une `icon` par entrée de `fileHandlers` (icônes de documents de
+  Kazo OS), que le modèle de 3.5.0 refusait avec `Unknown property 'icon' at
+  'manifest.fileHandlers[n]'` : leurs soumissions échouaient à « Check folders ». Aucune règle
+  n'est copiée dans l'outil.
 
 - Canal bêta (2026-11-14, ADR 0271) : rétention de 3 bêtas par app en plus des 3 stables ; une
   bêta plus ancienne que la dernière stable est refusée ; la « reconstruction seule » exige aussi
