@@ -207,8 +207,47 @@
       },
       "license": "GPL-3.0",
       "repository": "https://github.com/Kazo-ca/Os-App-Chess",
-      "latestVersion": "1.1.3",
+      "latestVersion": "1.1.5",
       "versions": [
+        {
+          "version": "1.1.5",
+          "commit": "b4a7074ded65f94f600dd3fa5897a25af597d5fb",
+          "package": "packages/ca.kazo.chess/1.1.5/ca.kazo.chess-1.1.5.kazoapp",
+          "sha256": "82db2650baf5eeeeb6cd424b595bef821873d9987299ad95638d181bc7e906eb",
+          "size": 1348014,
+          "publishedAt": "2026-12-15T03:50:16+00:00",
+          "capabilities": [
+            "dialogs.file-open",
+            "dialogs.file-save",
+            "filesystem.user-home.read",
+            "filesystem.user-home.write"
+          ],
+          "sdkCompatibility": {
+            "minimumVersion": "3.8.0"
+          },
+          "icon": "assets/ca.kazo.chess/1.1.5/icon.png",
+          "screenshots": [
+            "assets/ca.kazo.chess/1.1.5/screenshots/1.png",
+            "assets/ca.kazo.chess/1.1.5/screenshots/2.png",
+            "assets/ca.kazo.chess/1.1.5/screenshots/3.png"
+          ],
+          "descriptions": {
+            "en": "assets/ca.kazo.chess/1.1.5/description.en.md",
+            "fr": "assets/ca.kazo.chess/1.1.5/description.fr.md"
+          },
+          "signature": "GJuhWWJ0Alz2gfEqTykYXNDKzJuEQ3qegny0ruOsVpjgBdPJnWNYkhYPrCiO2sJj4/vBBnCOse3QEL2YZaNzHw==",
+          "fileHandlers": [
+            {
+              "mediaType": "application/x-chess-pgn",
+              "extensions": [
+                ".pgn"
+              ],
+              "actions": [
+                "open"
+              ]
+            }
+          ]
+        },
         {
           "version": "1.1.3",
           "commit": "e2761240ebe276718c69764294ce9b52a97a9434",
@@ -275,45 +314,6 @@
             "fr": "assets/ca.kazo.chess/1.1.2/description.fr.md"
           },
           "signature": "pgEGghpMbS05R6TeNljqGD70Y9uVGEcKGcI2bt8rJkd\u002BOH96OH1hc9byPFQ32IRPa24BfRS\u002Bkt47Ts/5kYc8Ow==",
-          "fileHandlers": [
-            {
-              "mediaType": "application/x-chess-pgn",
-              "extensions": [
-                ".pgn"
-              ],
-              "actions": [
-                "open"
-              ]
-            }
-          ]
-        },
-        {
-          "version": "1.1.1",
-          "commit": "bb75622bdd94f25197a9f9180de8fddc9321a48a",
-          "package": "packages/ca.kazo.chess/1.1.1/ca.kazo.chess-1.1.1.kazoapp",
-          "sha256": "3617805ac03ae58b43cbaa4c46f73913f237ec1346749adc7a7d2bd3e8cd497b",
-          "size": 1348034,
-          "publishedAt": "2026-11-15T21:56:28+00:00",
-          "capabilities": [
-            "dialogs.file-open",
-            "dialogs.file-save",
-            "filesystem.user-home.read",
-            "filesystem.user-home.write"
-          ],
-          "sdkCompatibility": {
-            "minimumVersion": "3.4.0"
-          },
-          "icon": "assets/ca.kazo.chess/1.1.1/icon.png",
-          "screenshots": [
-            "assets/ca.kazo.chess/1.1.1/screenshots/1.png",
-            "assets/ca.kazo.chess/1.1.1/screenshots/2.png",
-            "assets/ca.kazo.chess/1.1.1/screenshots/3.png"
-          ],
-          "descriptions": {
-            "en": "assets/ca.kazo.chess/1.1.1/description.en.md",
-            "fr": "assets/ca.kazo.chess/1.1.1/description.fr.md"
-          },
-          "signature": "kRtQcXDFb1LUdmUgLYl/yy8RM8ZWIV2Yyv3aeOUkWClc/Nf\u002BY1N0NARdgOib1KuWpFtSml19qQ5OwW21AlGcMw==",
           "fileHandlers": [
             {
               "mediaType": "application/x-chess-pgn",
