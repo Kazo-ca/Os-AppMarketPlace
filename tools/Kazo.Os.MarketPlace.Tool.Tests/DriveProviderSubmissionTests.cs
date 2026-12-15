@@ -6,6 +6,7 @@ namespace Kazo.Os.MarketPlace.Tests;
 /// Kazo OS manifest validator the catalog tool is built with: these tests pin that the catalog
 /// applies them, one submission per refused rule.
 /// </summary>
+[Collection(ConsoleCollection.Name)]
 public sealed class DriveProviderSubmissionTests : IDisposable
 {
     private const string AppId = "org.example.drives";

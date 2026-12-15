@@ -3,6 +3,7 @@ using System.Text.Json.Nodes;
 namespace Kazo.Os.MarketPlace.Tests;
 
 /// <summary>ADR 0214 §2 of Kazo-ca/Os: the catalog signs its packages.</summary>
+[Collection(ConsoleCollection.Name)]
 public sealed class PackageSignerTests : IDisposable
 {
     private static readonly DateTimeOffset Now = new(2026, 10, 31, 12, 0, 0, TimeSpan.Zero);
